@@ -47,7 +47,6 @@ Currently exploring cloud infrastructure, DevOps automation and modern AI integr
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-FF6B00?style=for-the-badge)
 
 ### AI & Integrations
 
@@ -86,7 +85,7 @@ An AI-powered platform that transforms written scripts into visual stories.
 - AI image and video generation.
 - Background processing and status tracking.
 
-**Tech:** Node.js, Express.js, MongoDB, Redis, BullMQ, ReAPI, Seedance, Seedream, AWS S3.
+**Tech:** Node.js, Express.js, MongoDB, Redis, ReAPI, Seedance, Seedream, AWS S3.
 
 ### 🛍️ 2. OYIL Shop – E-commerce & Rental Platform
 
@@ -109,12 +108,12 @@ A backend system for managing long-running AI video generation tasks.
 
 - Video, image and audio uploads.
 - Background job processing.
-- Redis and BullMQ queues.
+- Redis queues.
 - AI video API integration.
 - Job status tracking.
 - AWS S3 media storage.
 
-**Tech:** Node.js, Express.js, MongoDB, Redis, BullMQ, AWS S3.
+**Tech:** Node.js, Express.js, MongoDB, Redis, AWS S3.
 
 ### 🤖 4. Gemini 3D Desktop AI Assistant
 
