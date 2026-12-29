@@ -1,16 +1,17 @@
  <div align="center">
 
-# Hareesh | Backend Engineer
+# 👋 Hi, I'm Hareesh
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2800&pause=900&color=E6B800&center=true&vCenter=true&width=700&lines=Backend+Developer;Node.js+%26+Express.js;AI+Integration+Engineer;Building+Scalable+Backend+Systems)](https://github.com/hareeshjr1998)
+<a href="https://github.com/hareeshjr1998">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=800&color=E6B800&center=true&vCenter=true&width=650&lines=Node.js+Backend+Developer;Express.js+%7C+MongoDB;AI+%26+MCP+Integrations;Building+Scalable+Backend+Systems;Always+Learning+New+Technologies" alt="Animated typing introduction"/>
+</a>
 
-### Node.js · Express.js · MongoDB · AI Integration · Cloud & DevOps
+### Backend Developer | AI Integrations | DevOps Learner
 
-Building scalable backend applications, intelligent AI solutions, secure APIs and reliable server infrastructure.
+Building backend applications, intelligent AI integrations and reliable server solutions.
 
 [![GitHub](https://img.shields.io/badge/GitHub-hareeshjr1998-181717?style=for-the-badge&logo=github)](https://github.com/hareeshjr1998)
-[![Location](https://img.shields.io/badge/Location-Madurai%2C_India-E6B800?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Madurai%2C+Tamil+Nadu%2C+India)
-[![Profile Views](https://komarev.com/ghpvc/?username=hareeshjr1998&style=for-the-badge&color=E6B800)](https://github.com/hareeshjr1998)
+[![Location](https://img.shields.io/badge/Location-Madurai%2C_India-E6B800?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Madurai%2C+Tamil+Nadu)
 
 </div>
 
@@ -18,158 +19,147 @@ Building scalable backend applications, intelligent AI solutions, secure APIs an
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Hareesh**, a Backend Developer with 4+ years of software development experience.
+I'm Hareesh, a Backend Developer with 4+ years of software development experience.
 
-I specialize in building backend applications, REST APIs, payment integrations, AI-powered applications and server deployment workflows.
+I specialize in Node.js backend development, REST APIs, MongoDB, payment integrations and AI-powered application development.
 
-I enjoy solving real-world technical problems and developing scalable systems that connect frontend applications, backend services and third-party platforms.
+Currently exploring cloud infrastructure, DevOps automation and modern AI integration technologies.
 
-- 🔹 Backend development using Node.js and Express.js.
-- 🔹 REST API development and database architecture.
-- 🔹 Payment gateway and third-party API integrations.
-- 🔹 AI-powered application development.
+- 🔹 Backend application development.
+- 🔹 REST API development and database management.
+- 🔹 Payment gateway and third-party integrations.
+- 🔹 AI integrations using Claude, MCP and ElevenLabs.
 - 🔹 Background job processing and automation.
-- 🔹 Linux server management and deployment.
-
-📍 Madurai, Tamil Nadu, India.
+- 🔹 Learning and practicing AWS and Hostinger deployments.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
 ### Backend Development
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
 
-### Database & Queue
+### Database & Background Processing
+
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![BullMQ](https://img.shields.io/badge/BullMQ-FF6B00?style=for-the-badge)
 
 ### AI & Integrations
+
+![Claude](https://img.shields.io/badge/Claude-CC785C?style=for-the-badge&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-6E56CF?style=for-the-badge)
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+### Payment & Third-Party Integrations
+
 ![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp_Business_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 
-### Frontend & Desktop
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+### DevOps & Cloud (Learning & Practical Experience)
 
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS_S3-FF9900?style=for-the-badge&logo=amazons3&logoColor=white)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge)
+![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. 🎬 AI MOvie – AI-Powered Video Generation Platform
+### 🎬 1. AI MOvie – AI Video Generation Platform
 
-An AI-powered video creation platform that transforms written scripts into visual stories.
+An AI-powered platform that transforms written scripts into visual stories.
 
-**Key Features**
 - Script-to-scene conversion.
 - AI character creation and management.
-- Scene configuration and story development.
+- Scene configuration.
 - Project and asset storage.
-- AI image generation.
-- AI video generation.
-- Background video processing and status tracking.
+- AI image and video generation.
+- Background processing and status tracking.
 
-**Technologies:** Node.js, Express.js, MongoDB, Redis, BullMQ, ReAPI, Seedance, Seedream, AWS S3.
+**Tech:** Node.js, Express.js, MongoDB, Redis, BullMQ, ReAPI, Seedance, Seedream, AWS S3.
 
----
+### 🛍️ 2. OYIL Shop – E-commerce & Rental Platform
 
-### 2. 🛍️ OYIL Shop – E-commerce & Rental Management Platform
+A platform for managing products, rental bookings, payments and business operations.
 
-An e-commerce and rental management platform designed to handle product listings, customer bookings, payments and order operations.
-
-**Key Features**
 - Product and rental management.
-- Customer authentication and authorization.
-- Rental booking and date availability.
-- Inventory and stock management.
-- Order cancellation and refund processing.
+- Authentication and authorization.
+- Rental booking and stock management.
 - Razorpay payment integration.
-- Wallet and reward points.
+- Refund and wallet management.
 - Shiprocket courier integration.
-- WhatsApp Business notifications.
-- Admin and super-admin role permissions.
+- WhatsApp notifications.
+- Admin and super-admin permissions.
 
-**Technologies:** Node.js, Express.js, MongoDB, React, Razorpay, Shiprocket, WhatsApp Business API.
+**Tech:** Node.js, Express.js, MongoDB, Razorpay, Shiprocket, WhatsApp Business API.
 
----
+### ⚙️ 3. AI Video Processing System
 
-### 3. ⚙️ AI Video Processing & Background Job System
+A backend system for managing long-running AI video generation tasks.
 
-A backend processing system for handling long-running AI video generation requests efficiently.
-
-**Key Features**
 - Video, image and audio uploads.
-- Asynchronous job processing.
-- Redis and BullMQ job queues.
-- AI video generation API integration.
-- Job status monitoring.
-- Generated media storage.
-- Backend API integration.
+- Background job processing.
+- Redis and BullMQ queues.
+- AI video API integration.
+- Job status tracking.
+- AWS S3 media storage.
 
-**Technologies:** Node.js, Express.js, MongoDB, Redis, BullMQ, ReAPI, AWS S3.
+**Tech:** Node.js, Express.js, MongoDB, Redis, BullMQ, AWS S3.
 
----
+### 🤖 4. Gemini 3D Desktop AI Assistant
 
-### 4. 🤖 Gemini 3D Desktop AI Assistant
+A desktop AI assistant with an interactive 3D virtual character.
 
-An interactive desktop AI assistant combining Google's Gemini API with a 3D virtual character and voice interaction.
-
-**Key Features**
-- Gemini AI integration.
-- Interactive 3D character.
-- VRM character model support.
-- Voice input and text-to-speech.
+- Gemini API integration.
+- 3D VRM character.
+- Voice interaction.
+- Text-to-speech.
 - English and Tamil language support.
-- Desktop application interface.
+- Electron desktop application.
 
-**Technologies:** Node.js, Express.js, Electron, Three.js, Three-VRM, Gemini API.
+**Tech:** Node.js, Express.js, Electron, Three.js, Three-VRM, Gemini API.
 
----
+### ☁️ 5. Server Deployment & DevOps
 
-### 5. ☁️ Server Deployment & DevOps Automation
+Hands-on learning and practical work with server hosting and application deployment.
 
-Server infrastructure and deployment workflows for hosting and maintaining Node.js applications.
-
-**Key Features**
-- Ubuntu Linux server configuration.
-- NGINX reverse proxy configuration.
+- Ubuntu Linux server setup.
+- Hostinger hosting and DNS configuration.
+- AWS cloud infrastructure exploration.
+- NGINX reverse proxy.
 - PM2 process management.
-- Domain and DNS configuration.
-- SSL certificate management.
-- GitHub release-based deployment.
-- CI/CD automation using shell scripts.
-- AWS S3 object storage integration.
-- Application logs and troubleshooting.
+- SSL certificate configuration.
+- GitHub-based deployment automation.
+- AWS S3 storage integration.
+- Server monitoring and troubleshooting.
 
-**Technologies:** Ubuntu, AWS, DigitalOcean, NGINX, PM2, GitHub, Certbot, Shell Scripting.
+**Tech:** Linux, Hostinger, AWS, NGINX, PM2, GitHub, Certbot.
 
 ---
 
-## 💼 What I Can Build
+## 💼 Services I Can Provide
 
-- Custom Node.js backend applications.
-- REST API development and integration.
-- MongoDB database design and optimization.
-- Authentication and authorization systems.
-- Razorpay payment gateway integration.
+- Node.js backend development.
+- Express.js REST API development.
+- MongoDB database integration.
+- Authentication and authorization.
+- Razorpay payment integration.
 - WhatsApp Business API integration.
-- AI API integration (OpenAI / Gemini).
-- Background processing using Redis and BullMQ.
-- Cloud storage and file management.
-- Linux server deployment and maintenance.
+- AI API integration.
+- Claude and MCP integrations.
+- ElevenLabs voice API integration.
+- Redis and BullMQ background jobs.
+- Linux server deployment and troubleshooting.
 
 ---
 
@@ -177,32 +167,36 @@ Server infrastructure and deployment workflows for hosting and maintaining Node.
 
 <div align="center">
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=hareeshjr1998&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub Statistics"/>
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=hareeshjr1998&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub Stats"/>
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hareeshjr1998&layout=compact&hide_border=true&theme=tokyonight" alt="Most Used Languages"/>
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hareeshjr1998&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages"/>
 
-<a href="https://git.io/streak-stats">
-<img src="https://streak-stats.demolab.com?user=hareeshjr1998&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-</a>
+<img src="https://streak-stats.demolab.com?user=hareeshjr1998&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+## 📈 Contribution Activity
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hareeshjr1998)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-E6B800?style=for-the-badge&logo=vercel&logoColor=black)](https://hareeshm.vercel.app)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hareeshjr1998&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
 
-### 🚀 Let's Build Something Great Together!
+</div>
 
-**Backend Development | API Integration | AI Applications | Cloud & DevOps**
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/hareeshjr1998)
+
+[![Portfolio](https://img.shields.io/badge/My_Portfolio-E6B800?style=for-the-badge&logo=vercel&logoColor=black)](https://hareeshm.vercel.app)
+
+### 💡 Build. Learn. Integrate. Deploy.
+
+**Always exploring new technologies and building useful solutions.**
 
 </div>
