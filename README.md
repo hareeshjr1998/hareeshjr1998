@@ -1,98 +1,108 @@
  <div align="center">
 
-# 👋 Hi, I'm Hareesh
+<img src="assets/hareesh-dev-banner.gif" width="100%" alt="Hareesh animated developer banner"/>
+
+# 👋 Hey, I'm Hareesh
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=27&duration=2200&pause=700&color=00E5FF&center=true&vCenter=true&width=750&lines=Node.js+Backend+Developer;Express.js+%7C+MongoDB+Engineer;AI+%26+MCP+Integration+Developer;Building+Smart+Backend+Systems;Turning+Ideas+Into+Working+Products" alt="Animated typing introduction"/>
+
+### `BACKEND ENGINEER` · `AI INTEGRATION` · `DEVOPS EXPLORER`
+
+Building powerful APIs, intelligent applications and scalable backend systems.
+
+<br/>
 
 <a href="https://github.com/hareeshjr1998">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=800&color=E6B800&center=true&vCenter=true&width=650&lines=Node.js+Backend+Developer;Express.js+%7C+MongoDB;AI+%26+MCP+Integrations;Building+Scalable+Backend+Systems;Always+Learning+New+Technologies" alt="Animated typing introduction"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-### Backend Developer | AI Integrations | DevOps Learner
-
-Building backend applications, intelligent AI integrations and reliable server solutions.
-
-[![GitHub](https://img.shields.io/badge/GitHub-hareeshjr1998-181717?style=for-the-badge&logo=github)](https://github.com/hareeshjr1998)
-[![Location](https://img.shields.io/badge/Location-Madurai%2C_India-E6B800?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Madurai%2C+Tamil+Nadu)
+<a href="https://hareeshm.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=hareeshjr1998&style=for-the-badge&color=8B5CF6" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🧑‍💻 About Me
 
-I'm Hareesh, a Backend Developer with 4+ years of software development experience.
+Hello! I'm **Hareesh**, a Backend Developer with 4+ years of software development experience.
 
-I specialize in Node.js backend development, REST APIs, MongoDB, payment integrations and AI-powered application development.
+I enjoy designing backend architectures, developing REST APIs, integrating AI services and building real-world applications.
 
-Currently exploring cloud infrastructure, DevOps automation and modern AI integration technologies.
-
-- 🔹 Backend application development.
-- 🔹 REST API development and database management.
-- 🔹 Payment gateway and third-party integrations.
-- 🔹 AI integrations using Claude, MCP and ElevenLabs.
-- 🔹 Background job processing and automation.
-- 🔹 Learning and practicing AWS and Hostinger deployments.
+- ⚡ Backend development with Node.js and Express.js.
+- 🗄️ Database design and management with MongoDB.
+- 🔗 Payment gateways and third-party API integrations.
+- 🤖 AI integrations with Claude, MCP, Gemini and ElevenLabs.
+- ⚙️ Background processing with Redis and BullMQ.
+- ☁️ Learning and practicing AWS and Hostinger deployment.
+- 🚀 Interested in building scalable and reliable applications.
 
 ---
 
-## 🛠️ Tech Stack
+## ⚡ My Technology Universe
 
-### Backend Development
+### 🔷 Backend Development
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,js" />
+</p>
 
-### Database & Background Processing
+### 🟢 Database & Processing
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,redis" />
+</p>
 
-### AI & Integrations
+### 🤖 AI & Intelligent Integrations
 
-![Claude](https://img.shields.io/badge/Claude-CC785C?style=for-the-badge&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-6E56CF?style=for-the-badge)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/Claude-CC785C?style=for-the-badge&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+</p>
 
-### Payment & Third-Party Integrations
+### 💳 Payment & Integrations
 
-![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white)
-![WhatsApp](https://img.shields.io/badge/WhatsApp_Business_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white"/>
+<img src="https://img.shields.io/badge/WhatsApp_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+<img src="https://img.shields.io/badge/Shiprocket-6C3CE9?style=for-the-badge"/>
+</p>
 
-### DevOps & Cloud (Learning & Practical Experience)
+### ☁️ DevOps & Cloud — Learning and Practical Experience
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge)
-![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=linux,nginx,aws,docker,githubactions" />
+<img src="https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white"/>
+<img src="https://img.shields.io/badge/PM2-2B037A?style=for-the-badge"/>
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🎬 1. AI MOvie – AI Video Generation Platform
+### 🎬 01. AI MOvie — AI Video Generation Platform
 
-An AI-powered platform that transforms written scripts into visual stories.
+**Turning written scripts into AI-powered visual stories.**
 
 - Script-to-scene conversion.
 - AI character creation and management.
-- Scene configuration.
+- Scene configuration and story development.
 - Project and asset storage.
 - AI image and video generation.
 - Background processing and status tracking.
 
-**Tech:** Node.js, Express.js, MongoDB, Redis, ReAPI, Seedance, Seedream, AWS S3.
+`Node.js` `Express.js` `MongoDB` `Redis` `ReAPI` `Seedance` `Seedream` `AWS S3`
 
-### 🛍️ 2. OYIL Shop – E-commerce & Rental Platform
+### 🛍️ 02. OYIL Shop — E-commerce & Rental Platform
 
-A platform for managing products, rental bookings, payments and business operations.
+**A complete backend solution for product rental and business management.**
 
 - Product and rental management.
-- Authentication and authorization.
+- Customer authentication and authorization.
 - Rental booking and stock management.
 - Razorpay payment integration.
 - Refund and wallet management.
@@ -100,37 +110,35 @@ A platform for managing products, rental bookings, payments and business operati
 - WhatsApp notifications.
 - Admin and super-admin permissions.
 
-**Tech:** Node.js, Express.js, MongoDB, Razorpay, Shiprocket, WhatsApp Business API.
+`Node.js` `Express.js` `MongoDB` `Razorpay` `Shiprocket` `WhatsApp API`
 
-### ⚙️ 3. AI Video Processing System
+### ⚙️ 03. AI Video Processing System
 
-A backend system for managing long-running AI video generation tasks.
+**Asynchronous processing for AI-powered video generation.**
 
 - Video, image and audio uploads.
-- Background job processing.
-- Redis queues.
+- Redis and BullMQ background queues.
 - AI video API integration.
-- Job status tracking.
-- AWS S3 media storage.
+- Job status monitoring.
+- Generated media storage.
 
-**Tech:** Node.js, Express.js, MongoDB, Redis, AWS S3.
+`Node.js` `Express.js` `MongoDB` `Redis` `BullMQ` `AWS S3`
 
-### 🤖 4. Gemini 3D Desktop AI Assistant
+### 🤖 04. Gemini 3D Desktop AI Assistant
 
-A desktop AI assistant with an interactive 3D virtual character.
+**An interactive desktop assistant with a 3D virtual character.**
 
 - Gemini API integration.
-- 3D VRM character.
-- Voice interaction.
-- Text-to-speech.
+- Interactive 3D VRM character.
+- Voice interaction and text-to-speech.
 - English and Tamil language support.
 - Electron desktop application.
 
-**Tech:** Node.js, Express.js, Electron, Three.js, Three-VRM, Gemini API.
+`Node.js` `Express.js` `Electron` `Three.js` `Three-VRM` `Gemini`
 
-### ☁️ 5. Server Deployment & DevOps
+### ☁️ 05. Server Deployment & DevOps
 
-Hands-on learning and practical work with server hosting and application deployment.
+**Practical server setup, deployment and infrastructure learning.**
 
 - Ubuntu Linux server setup.
 - Hostinger hosting and DNS configuration.
@@ -142,35 +150,51 @@ Hands-on learning and practical work with server hosting and application deploym
 - AWS S3 storage integration.
 - Server monitoring and troubleshooting.
 
-**Tech:** Linux, Hostinger, AWS, NGINX, PM2, GitHub, Certbot.
+`Linux` `Hostinger` `AWS` `NGINX` `PM2` `GitHub Actions`
 
 ---
 
-## 💼 Services I Can Provide
-
-- Node.js backend development.
-- Express.js REST API development.
-- MongoDB database integration.
-- Authentication and authorization.
-- Razorpay payment integration.
-- WhatsApp Business API integration.
-- AI API integration.
-- Claude and MCP integrations.
-- ElevenLabs voice API integration.
-- Redis and BullMQ background jobs.
-- Linux server deployment and troubleshooting.
-
----
-
-## 📊 GitHub Statistics
+## 🎥 Project Video Showcase
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=hareeshjr1998&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub Stats"/>
+### Watch My Development Projects
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hareeshjr1998&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages"/>
+<a href="assets/hareesh-intro.mp4">
+<img src="assets/hareesh-video-thumbnail.png" width="80%" alt="Watch Hareesh's developer introduction video"/>
+</a>
 
-<img src="https://streak-stats.demolab.com?user=hareeshjr1998&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+**▶ Click the thumbnail to open my project introduction video.**
+
+</div>
+
+---
+
+## 💼 What I Can Build
+
+| Service | Expertise |
+|---|---|
+| Backend Development | Node.js, Express.js |
+| API Development | REST API, integrations |
+| Database | MongoDB |
+| Payment Integration | Razorpay |
+| AI Integration | Claude, MCP, Gemini, ElevenLabs |
+| Background Processing | Redis, BullMQ |
+| Messaging | WhatsApp Business API |
+| Server Deployment | Linux, NGINX, PM2 |
+| Cloud Learning | AWS, Hostinger |
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hareeshjr1998&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=8B5CF6&text_color=FFFFFF&rank_icon=github" alt="GitHub statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hareeshjr1998&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF" alt="Most used languages"/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=hareeshjr1998&theme=tokyonight&hide_border=true&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -180,7 +204,7 @@ Hands-on learning and practical work with server hosting and application deploym
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hareeshjr1998&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hareeshjr1998&bg_color=0D1117&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution graph"/>
 
 </div>
 
@@ -190,12 +214,22 @@ Hands-on learning and practical work with server hosting and application deploym
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/hareeshjr1998)
+<a href="https://github.com/hareeshjr1998">
+<img src="https://img.shields.io/badge/GitHub-Connect-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-[![Portfolio](https://img.shields.io/badge/My_Portfolio-E6B800?style=for-the-badge&logo=vercel&logoColor=black)](https://hareeshm.vercel.app)
+<a href="https://hareeshm.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-Explore-00E5FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
 
-### 💡 Build. Learn. Integrate. Deploy.
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-**Always exploring new technologies and building useful solutions.**
+### ✨ BUILD · INTEGRATE · AUTOMATE · DEPLOY
+
+**Thanks for visiting my GitHub profile!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:2563EB,100:00E5FF&height=120&section=footer" width="100%"/>
 
 </div>
